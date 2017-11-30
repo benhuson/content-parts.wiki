@@ -14,6 +14,8 @@ To display the content parts you will need to add some template tags to your the
 * `has_content_parts( $args = null )`
 * `count_content_parts( $args = null )`
 
+See [examples of usage](https://github.com/benhuson/content-parts/wiki/Example-Usage).
+
 Installation
 ------------
 
