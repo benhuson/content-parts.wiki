@@ -1,6 +1,16 @@
-Divide your post content into parts that you can show in different areas of your theme templates.
+This plugin allows you to split your editable content into multiple parts and display each part using template tags within your theme, allowing you to create complex content layouts.
 
-If you want to spice up your theme layouts this plugin will allow you to show different parts of your content in different area of your theme templates - break out of a single column of content.
+It works in a similar way to how you split your content area into multiple pages...
+
+## Splitting your content into multiple parts
+
+The plugin adds a new button to the rich text editor.
+
+![](https://github.com/benhuson/content-parts/blob/master/assets/screenshot-1.png)
+
+Clicking this button will insert a break to divide your content into multiple parts. The break will be define by a dotted line and tag.
+
+![](https://github.com/benhuson/content-parts/blob/master/assets/screenshot-2.png)
 
 Documentation
 -------------
